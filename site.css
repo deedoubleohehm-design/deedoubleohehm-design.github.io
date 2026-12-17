@@ -60,7 +60,7 @@ footer a{color:var(--mute)}footer a:hover{color:var(--gold)}footer .links{displa
 .rules .htNav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.rules .htNav a{padding:6px 13px;border:1px solid #d9b25b66;border-radius:999px;color:#f6dc96;text-decoration:none;font:600 13px Cinzel,serif;background:rgba(0,0,0,.25)}.rules .htNav a:hover{background:rgba(217,178,91,.18)}
 .htS{border:1px solid #d9b25b55;border-radius:14px;margin:14px 0;background:rgba(0,0,0,.22);overflow:hidden;scroll-margin-top:90px}
 .htS>summary{cursor:pointer;list-style:none;padding:14px 18px;font:700 20px Cinzel,serif;color:#f6dc96;display:flex;align-items:center;gap:10px}
-.htS>summary::-webkit-details-marker{display:none}.htS>summary::before{content:'B8';transition:transform .2s}.htS[open]>summary::before{transform:rotate(90deg)}
+.htS>summary::-webkit-details-marker{display:none}.htS>summary::before{content:'▸';transition:transform .2s}.htS[open]>summary::before{transform:rotate(90deg)}
 .htS[open]>summary{border-bottom:1px solid #d9b25b33;margin-bottom:10px}
 .htS>p,.htS>ul{margin:0 18px 12px}
 .rules p{font-size:19px;line-height:2.0}.rules .gw{color:#ffb35a;font-weight:700;letter-spacing:.02em}
