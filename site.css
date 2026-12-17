@@ -82,3 +82,4 @@ footer a{color:var(--mute)}footer a:hover{color:var(--gold)}footer .links{displa
 .htSI{position:relative;display:inline-block;margin-left:10px}.htSI em{position:absolute;right:-6px;top:-6px;font:700 11px/14px Arial,sans-serif;font-style:normal;color:#fff;background:#7a4a10;border:1px solid #f6dc96;border-radius:8px;padding:0 3px}
 .htStat{font-weight:700}
 @media(max-width:600px){.rules p{font-size:17px;line-height:1.9}.htCardImg{width:200px}}
+.hero .soon{font:700 clamp(34px,6vw,64px)/1.1 Cinzel,serif;letter-spacing:.05em;color:#f6dc96;margin:6px 0 10px;text-shadow:0 0 18px rgba(255,140,40,.75),0 0 42px rgba(255,110,20,.45),0 3px 6px rgba(0,0,0,.9)}/* Jeff 2026-12-17 18:25: a big "Coming Q1 2027!" */
